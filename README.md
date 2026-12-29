@@ -1,4 +1,4 @@
-##PenAwan
+## PenAwan
 
 Aplikasi **Pengolahan Citra Digital (PCD)** berbasis Python untuk menulis huruf dan angka di udara menggunakan gerakan jari lewat webcam. Tulisan yang digambar akan dibaca secara otomatis oleh AI dan langsung mengeluarkan suara pelafalannya.
 
